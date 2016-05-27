@@ -7,10 +7,10 @@
 - [ ] Let `mask` take a function?
 - [ ] Achieve feature parity with https://github.com/RobinHerbots/jquery.inputmask
 - [ ] Support elastic pattern areas
-- [ ] Support `adjustCaretPosition` when deleting with "alt" down
 - [ ] Support right-to-left languages
 - [ ] Support non-English languages
 - [ ] Allow a masking character to be used as part of the pattern
+- [x] Support `adjustCaretPosition` when deleting with "alt" down
 - [x] Move integrations to root level
 - [x] Support `adjustCaretPosition` when pasting
 - [x] Support `adjustCaretPosition` when modifying a full mask

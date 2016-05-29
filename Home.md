@@ -9,7 +9,7 @@
 - [ ] Support elastic pattern areas
 - [ ] Support right-to-left languages
 - [ ] Support non-English languages
-- [ ] Allow a masking character to be used as part of the pattern
+- [x] Allow a masking character to be used as part of the pattern
 - [x] Support `adjustCaretPosition` when deleting with "alt" down
 - [x] Move integrations to root level
 - [x] Support `adjustCaretPosition` when pasting

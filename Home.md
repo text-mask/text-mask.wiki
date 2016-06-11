@@ -1,5 +1,6 @@
 # To-dos
 
+- [ ] Add `onAccept` and `onReject` callbacks
 - [ ] Add contributing instructions
 - [ ] See if, some how, component tests can be shared rather than having to write separate tests for each component (because all component tests look the same)
 - [ ] Use FlowType

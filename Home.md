@@ -2,8 +2,8 @@
 
 - [ ] Use FlowType
 - [ ] Add report of test coverage
-- [ ] Achieve feature parity with https://github.com/RobinHerbots/jquery.inputmask
-- [ ] Support elastic pattern areas
+- [x] Achieve feature parity with https://github.com/RobinHerbots/jquery.inputmask
+- [x] Support elastic pattern areas
 - [x] Let `mask` take a function?
 - [x] Add `onAccept` and `onReject` callbacks
 - [x] See if, some how, component tests can be shared rather than having to write separate tests for each component (because all component tests look the same)

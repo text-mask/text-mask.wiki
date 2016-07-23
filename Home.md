@@ -2,6 +2,7 @@
 
 - [ ] Use FlowType
 - [ ] Add report of test coverage
+- [ ] Add tests for general framework components expectations
 - [x] Achieve feature parity with https://github.com/RobinHerbots/jquery.inputmask
 - [x] Support elastic pattern areas
 - [x] Let `mask` take a function?

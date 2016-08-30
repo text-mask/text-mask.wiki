@@ -29,8 +29,9 @@ Make components for:
 - [ ] Vue
 - [ ] Angular 1
 - [ ] Cycle
-- [x] Ember
 - [ ] React Native (This one's not possible yet because React Native has no way to adjust caret position in a text field)
+- [ ] Polymer
+- [x] Ember
 - [x] React
 - [x] Vanilla
 - [x] ~~jQuery~~

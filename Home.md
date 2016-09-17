@@ -26,11 +26,11 @@
 - [x] Remove dependency on jsdiff
 
 Make components for:
-- [ ] Vue
 - [ ] Angular 1
 - [ ] Cycle
-- [ ] React Native (This one's not possible yet because React Native has no way to adjust caret position in a text field)
+- [ ] React Native
 - [ ] Polymer
+- [x] Vue
 - [x] Ember
 - [x] React
 - [x] Vanilla
